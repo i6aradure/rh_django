@@ -1,1 +1,1 @@
-# rh_django
+Primer proyecto utilizando django y react
